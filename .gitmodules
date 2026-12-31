@@ -2,3 +2,7 @@
 	path = linux
 	url = git@github.com:xbwwj/linux.git
 	branch = rv1103
+[submodule "mesa"]
+	path = mesa
+	url = git@ssh.gitlab.freedesktop.org:xbwwj/mesa.git
+	branch = rv1103
