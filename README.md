@@ -6,7 +6,7 @@ In this repo I develop RV1103 support for mainline linux kernel and mesa teflon 
 
 ## Files
 
-- `kernel/` submodule, patched based on drm-misc-next and [rk3576 series v19](https://lore.kernel.org/lkml/cover.1797916149.git.gahing@gahingwoo.com/)
+- `linux/` submodule, patched based on drm-misc-next and [rk3576 series v19](https://lore.kernel.org/lkml/cover.1797916149.git.gahing@gahingwoo.com/) rebase picks
 - `mesa/` submodule, patched based on mesa main branch
 - `buildroot/` to build a sysroot
 - `app/` the example tflite app to test
